@@ -1,2 +1,2 @@
 Alladi Prema Naveen
-Mobile number = "9505656564"
+Mobile number = "9505656562"
